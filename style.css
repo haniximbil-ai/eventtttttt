@@ -1,0 +1,142 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+background-color: #0d0d0d;
+font-family: Arial, Helvetica, sans-serif;
+padding: 30px;
+}
+.container{
+width: 100%;
+height: 500px;
+background: #000;
+border-radius: 10px;
+overflow: hidden;
+display: flex;
+}
+/* left swr */
+.left{
+width: 40%;
+background-image: url(party.jpg ) ;
+background-size: cover;
+background-position: center;
+}
+.reight{
+    width: 50%;
+    padding: 40px;
+    color: white;
+}
+h1{
+font-size: 48px;
+font-weight: bold;
+line-height: 1.1;
+color: white;
+}
+p{
+margin-top: 20px;
+color: #ccc;
+line-height: 1.6;
+}
+/* our m */
+.container2{
+width: 100%;
+height: 500px;
+background: #000;
+border-radius: 10px;
+overflow: hidden;
+display: flex;
+
+
+
+}
+.left2 img{
+width: 150%;
+height: 100%;
+padding-top: 50px;
+}
+.right2{
+width: 50%;
+    padding: 40px;
+    color: white;
+
+}
+.right2 h1{
+margin-left: 150px;
+padding: 10px;
+font-size: 48px;
+font-weight: bold;
+line-height: 1.1;
+color: white;
+
+
+}
+.right2 p{
+    margin-left: 150px;
+padding: 10px;
+margin-top: 20px;
+color: #ccc;
+line-height: 1.6;
+
+
+
+}
+/* what we */
+.container3{
+width: 100%;
+height: 700px;
+background: #000;
+border-radius: 10px;
+overflow: hidden;
+display: flex; 
+
+}
+.left3 img{
+
+width: 100%;
+height: 100%;
+padding-top: 50px;
+
+}
+.right3{
+width: 50%;
+padding: 100px;
+color: white;
+
+}
+.right3 h1{
+
+font-size: 48px;
+font-weight: bold;
+line-height: 1.1;
+color: white;
+
+
+}
+.right3 p{
+margin-top: 20px;
+line-height: 1.6;
+
+
+
+}
+/* action-title */
+
+.right3 .action-title{
+color: orange;
+margin-top: 30px;
+font-weight: bold;
+letter-spacing: 1px;
+
+}
+.small{
+
+color: #ccc;
+
+
+}
+
+
+
+/*  */
